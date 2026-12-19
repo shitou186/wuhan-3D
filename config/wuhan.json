@@ -1,0 +1,1922 @@
+{
+  "city": {
+    "name": "武汉",
+    "name_en": "WUHAN 3D",
+    "title": "漫游武汉",
+    "origin_lon": 114.3,
+    "origin_lat": 30.55,
+    "chunk_size_m": 1000,
+    "profiles": {
+      "dev": {
+        "bbox": [
+          114.235,
+          30.495,
+          114.435,
+          30.615
+        ],
+        "description": "两江核心 + 龟蛇锁大江 + 黄鹤楼 + 汉口历史风貌 + 东湖全貌 + 武大 + 光谷广场快速闭环"
+      },
+      "full": {
+        "bbox": [
+          114.18,
+          30.46,
+          114.48,
+          30.65
+        ],
+        "description": "武汉主城全区（约 29 km × 21 km），囊括三镇核心、百湖水系、主要山体与跨江大桥群"
+      }
+    }
+  },
+  "hydrology": {
+    "default_river_level_m": 16.5,
+    "water_bodies": [
+      {
+        "id": "yangtze",
+        "name": "长江",
+        "type": "river",
+        "level_m": 16.2,
+        "color": "#1a5678",
+        "deep_color": "#0e3854"
+      },
+      {
+        "id": "hanjiang",
+        "name": "汉江",
+        "type": "river",
+        "level_m": 16.6,
+        "color": "#1e637d",
+        "deep_color": "#124259"
+      },
+      {
+        "id": "east_lake",
+        "name": "东湖",
+        "type": "lake",
+        "level_m": 19.6,
+        "color": "#1d6580",
+        "deep_color": "#13475e",
+        "bbox": [
+          114.355,
+          30.515,
+          114.465,
+          30.605
+        ]
+      },
+      {
+        "id": "shahu",
+        "name": "沙湖",
+        "type": "lake",
+        "level_m": 19.0,
+        "color": "#1f6882",
+        "deep_color": "#14495e",
+        "bbox": [
+          114.318,
+          30.555,
+          114.358,
+          30.585
+        ]
+      },
+      {
+        "id": "chuhe",
+        "name": "楚河",
+        "type": "canal",
+        "level_m": 19.2,
+        "color": "#206a85",
+        "deep_color": "#144a60",
+        "bbox": [
+          114.335,
+          30.548,
+          114.365,
+          30.565
+        ]
+      },
+      {
+        "id": "yuehu",
+        "name": "月湖",
+        "type": "lake",
+        "level_m": 18.2,
+        "color": "#1e647d",
+        "deep_color": "#134559",
+        "bbox": [
+          114.248,
+          30.55,
+          114.274,
+          30.562
+        ]
+      },
+      {
+        "id": "lianhuahu",
+        "name": "莲花湖",
+        "type": "lake",
+        "level_m": 18.2,
+        "color": "#1e647d",
+        "deep_color": "#134559",
+        "bbox": [
+          114.267,
+          30.545,
+          114.281,
+          30.553
+        ]
+      },
+      {
+        "id": "moshuihu",
+        "name": "墨水湖",
+        "type": "lake",
+        "level_m": 18.0,
+        "color": "#1c6079",
+        "deep_color": "#114154",
+        "bbox": [
+          114.2,
+          30.515,
+          114.258,
+          30.548
+        ]
+      },
+      {
+        "id": "nanhu",
+        "name": "南湖",
+        "type": "lake",
+        "level_m": 18.8,
+        "color": "#1d627a",
+        "deep_color": "#124256",
+        "bbox": [
+          114.315,
+          30.462,
+          114.395,
+          30.506
+        ]
+      },
+      {
+        "id": "zilai_lake",
+        "name": "紫阳湖",
+        "type": "lake",
+        "level_m": 18.5,
+        "color": "#1e647e",
+        "deep_color": "#134559",
+        "bbox": [
+          114.3,
+          30.53,
+          114.316,
+          30.54
+        ]
+      }
+    ],
+    "causeways": [
+      {
+        "id": "huzhongdao",
+        "name": "东湖湖中道",
+        "elevation_above_water_m": 1.6,
+        "width_m": 11.5,
+        "tree_spacing_m": 18.0,
+        "points": [
+          [
+            114.3745,
+            30.5765
+          ],
+          [
+            114.3822,
+            30.5833
+          ],
+          [
+            114.3855,
+            30.579
+          ],
+          [
+            114.3883,
+            30.5747
+          ],
+          [
+            114.3915,
+            30.5695
+          ],
+          [
+            114.3942,
+            30.5649
+          ],
+          [
+            114.3968,
+            30.5626
+          ],
+          [
+            114.402,
+            30.5582
+          ],
+          [
+            114.4065,
+            30.5555
+          ]
+        ],
+        "arch_bridges": [
+          {
+            "lon": 114.3868,
+            "lat": 30.5768,
+            "span_m": 34,
+            "name": "行吟拱桥"
+          },
+          {
+            "lon": 114.393,
+            "lat": 30.567,
+            "span_m": 36,
+            "name": "湖光拱桥"
+          },
+          {
+            "lon": 114.3995,
+            "lat": 30.5604,
+            "span_m": 32,
+            "name": "磨山北拱桥"
+          }
+        ]
+      },
+      {
+        "id": "moshandao",
+        "name": "东湖磨山道",
+        "elevation_above_water_m": 1.5,
+        "width_m": 9.5,
+        "tree_spacing_m": 16.0,
+        "points": [
+          [
+            114.3652,
+            30.5498
+          ],
+          [
+            114.3745,
+            30.549
+          ],
+          [
+            114.3845,
+            30.5482
+          ],
+          [
+            114.3945,
+            30.5485
+          ],
+          [
+            114.404,
+            30.5505
+          ]
+        ],
+        "arch_bridges": [
+          {
+            "lon": 114.38,
+            "lat": 30.5485,
+            "span_m": 30,
+            "name": "东湖风光桥"
+          }
+        ]
+      },
+      {
+        "id": "jiaoyedao",
+        "name": "东湖郊野道",
+        "elevation_above_water_m": 1.5,
+        "width_m": 8.5,
+        "tree_spacing_m": 20.0,
+        "points": [
+          [
+            114.4081,
+            30.567
+          ],
+          [
+            114.4147,
+            30.5763
+          ],
+          [
+            114.4237,
+            30.5741
+          ],
+          [
+            114.4329,
+            30.5648
+          ]
+        ],
+        "arch_bridges": [
+          {
+            "lon": 114.4192,
+            "lat": 30.5755,
+            "span_m": 32,
+            "name": "鹅咏阳春桥"
+          }
+        ]
+      },
+      {
+        "id": "shahu_jiuquqiao",
+        "name": "沙湖九曲桥与湖堤",
+        "elevation_above_water_m": 1.4,
+        "width_m": 6.0,
+        "tree_spacing_m": 18.0,
+        "points": [
+          [
+            114.326,
+            30.57
+          ],
+          [
+            114.3302,
+            30.5716
+          ],
+          [
+            114.3342,
+            30.5704
+          ]
+        ],
+        "arch_bridges": [
+          {
+            "lon": 114.3302,
+            "lat": 30.5716,
+            "span_m": 24,
+            "name": "沙湖九曲桥"
+          }
+        ]
+      }
+    ],
+    "islands": [
+      {
+        "id": "jiunudun",
+        "name": "九女墩",
+        "lon": 114.38075,
+        "lat": 30.56565,
+        "radius_m": 75,
+        "peak_m": 28.0,
+        "has_pavilion": true
+      },
+      {
+        "id": "huxinting_island",
+        "name": "东湖湖心亭岛",
+        "lon": 114.38425,
+        "lat": 30.55965,
+        "radius_m": 62,
+        "peak_m": 24.5,
+        "has_pavilion": true
+      },
+      {
+        "id": "laoshuwei",
+        "name": "老鼠尾半岛",
+        "lon": 114.37125,
+        "lat": 30.55795,
+        "radius_m": 145,
+        "peak_m": 25.0,
+        "has_pavilion": true
+      },
+      {
+        "id": "tingtao_peninsula",
+        "name": "听涛半岛",
+        "lon": 114.36595,
+        "lat": 30.57595,
+        "radius_m": 240,
+        "peak_m": 28.0,
+        "has_pavilion": true
+      },
+      {
+        "id": "meiyuan_peninsula",
+        "name": "梅园半岛",
+        "lon": 114.39525,
+        "lat": 30.54965,
+        "radius_m": 220,
+        "peak_m": 34.0,
+        "has_pavilion": true
+      },
+      {
+        "id": "luoyan_islands",
+        "name": "落雁岛",
+        "lon": 114.42725,
+        "lat": 30.57765,
+        "radius_m": 210,
+        "peak_m": 30.0,
+        "has_pavilion": true
+      },
+      {
+        "id": "shahu_island",
+        "name": "沙湖湖心岛",
+        "lon": 114.33155,
+        "lat": 30.57185,
+        "radius_m": 68,
+        "peak_m": 23.0,
+        "has_pavilion": true
+      },
+      {
+        "id": "yuehu_peninsula",
+        "name": "月湖半岛",
+        "lon": 114.25725,
+        "lat": 30.55865,
+        "radius_m": 110,
+        "peak_m": 23.5,
+        "has_pavilion": true
+      }
+    ]
+  },
+  "hills": [
+    {
+      "id": "sheshan",
+      "name": "蛇山",
+      "lon": 114.29855,
+      "lat": 30.54705,
+      "peak_m": 82.0,
+      "rx_m": 920,
+      "rz_m": 240,
+      "angle_deg": -5
+    },
+    {
+      "id": "guishan",
+      "name": "龟山",
+      "lon": 114.26855,
+      "lat": 30.55885,
+      "peak_m": 90.0,
+      "rx_m": 780,
+      "rz_m": 300,
+      "angle_deg": 8
+    },
+    {
+      "id": "luojiashan",
+      "name": "珞珈山",
+      "lon": 114.35925,
+      "lat": 30.54025,
+      "peak_m": 118.0,
+      "rx_m": 780,
+      "rz_m": 540,
+      "angle_deg": 18
+    },
+    {
+      "id": "moshan",
+      "name": "磨山",
+      "lon": 114.40275,
+      "lat": 30.55195,
+      "peak_m": 116.0,
+      "rx_m": 920,
+      "rz_m": 460,
+      "angle_deg": 10
+    },
+    {
+      "id": "yujiashan",
+      "name": "喻家山",
+      "lon": 114.42125,
+      "lat": 30.51995,
+      "peak_m": 149.0,
+      "rx_m": 850,
+      "rz_m": 520,
+      "angle_deg": -15
+    },
+    {
+      "id": "maanshan",
+      "name": "马鞍山",
+      "lon": 114.44975,
+      "lat": 30.52845,
+      "peak_m": 136.0,
+      "rx_m": 1100,
+      "rz_m": 620,
+      "angle_deg": 12
+    },
+    {
+      "id": "hongshan",
+      "name": "洪山",
+      "lon": 114.33225,
+      "lat": 30.53395,
+      "peak_m": 72.0,
+      "rx_m": 460,
+      "rz_m": 310,
+      "angle_deg": 20
+    },
+    {
+      "id": "meizishan",
+      "name": "梅子山",
+      "lon": 114.24825,
+      "lat": 30.55325,
+      "peak_m": 56.0,
+      "rx_m": 320,
+      "rz_m": 220,
+      "angle_deg": 0
+    },
+    {
+      "id": "fengguang_hill",
+      "name": "风光村小丘",
+      "lon": 114.37675,
+      "lat": 30.54095,
+      "peak_m": 68.0,
+      "rx_m": 420,
+      "rz_m": 260,
+      "angle_deg": 5
+    }
+  ],
+  "style_zones": [
+    {
+      "id": "skyline_cbd",
+      "name": "两江四岸摩天商务带",
+      "centers": [
+        [
+          114.31155,
+          30.58685,
+          1500
+        ],
+        [
+          114.29825,
+          30.60395,
+          1600
+        ],
+        [
+          114.26875,
+          30.59695,
+          1500
+        ],
+        [
+          114.27075,
+          30.54495,
+          1100
+        ],
+        [
+          114.33675,
+          30.55895,
+          1000
+        ]
+      ],
+      "default_height_m": 78,
+      "glass_ratio": 0.72
+    },
+    {
+      "id": "historic_hankou",
+      "name": "汉口历史风貌区",
+      "centers": [
+        [
+          114.28925,
+          30.58395,
+          1150
+        ],
+        [
+          114.28225,
+          30.57895,
+          900
+        ]
+      ],
+      "default_height_m": 16,
+      "glass_ratio": 0.08
+    },
+    {
+      "id": "historic_wuchang",
+      "name": "武昌古城风貌区",
+      "centers": [
+        [
+          114.29725,
+          30.54595,
+          950
+        ],
+        [
+          114.30625,
+          30.54995,
+          850
+        ]
+      ],
+      "default_height_m": 12,
+      "glass_ratio": 0.05
+    },
+    {
+      "id": "campus_heritage",
+      "name": "高校与楚风人文区",
+      "centers": [
+        [
+          114.35725,
+          30.54095,
+          1200
+        ],
+        [
+          114.35745,
+          30.56455,
+          650
+        ],
+        [
+          114.40825,
+          30.51595,
+          1100
+        ]
+      ],
+      "default_height_m": 18,
+      "glass_ratio": 0.18
+    },
+    {
+      "id": "scenic_lakeside",
+      "name": "东湖及湖山生态低密区",
+      "centers": [
+        [
+          114.38975,
+          30.56045,
+          3400
+        ],
+        [
+          114.26855,
+          30.55885,
+          700
+        ],
+        [
+          114.25475,
+          30.55845,
+          650
+        ]
+      ],
+      "default_height_m": 10,
+      "glass_ratio": 0.12
+    },
+    {
+      "id": "industrial_venue",
+      "name": "光谷科创与大型场馆区",
+      "centers": [
+        [
+          114.39295,
+          30.50885,
+          1400
+        ],
+        [
+          114.41475,
+          30.50645,
+          1500
+        ]
+      ],
+      "default_height_m": 42,
+      "glass_ratio": 0.55
+    }
+  ],
+  "cherry_blossom_zones": [
+    {
+      "name": "武汉大学樱花大道",
+      "lon": 114.35595,
+      "lat": 30.54065,
+      "radius_m": 480,
+      "ratio": 0.42
+    },
+    {
+      "name": "东湖磨山樱花园",
+      "lon": 114.39825,
+      "lat": 30.55025,
+      "radius_m": 520,
+      "ratio": 0.48
+    },
+    {
+      "name": "晴川阁临江樱花",
+      "lon": 114.27745,
+      "lat": 30.55895,
+      "radius_m": 220,
+      "ratio": 0.28
+    },
+    {
+      "name": "西北湖与汉口江滩樱花林",
+      "lon": 114.29825,
+      "lat": 30.59445,
+      "radius_m": 280,
+      "ratio": 0.22
+    }
+  ],
+  "hero_landmarks": [
+    {
+      "id": "yellow_crane_tower",
+      "name": "黄鹤楼",
+      "tier": 0,
+      "lon": 114.29705,
+      "lat": 30.54708,
+      "exclude_radius_m": 115,
+      "rotation_deg": 0,
+      "height_m": 51.4,
+      "category": "hero_heritage",
+      "glb_override": "models/yellow_crane_tower.glb",
+      "sub_elements": {
+        "baiyun_pavilion": {
+          "lon": 114.29983,
+          "lat": 30.54675,
+          "exclude_radius_m": 45
+        },
+        "shengxiang_pagoda": {
+          "lon": 114.29546,
+          "lat": 30.54754,
+          "exclude_radius_m": 28
+        },
+        "millennium_bell": {
+          "lon": 114.29798,
+          "lat": 30.54676,
+          "exclude_radius_m": 24
+        },
+        "west_archway": {
+          "lon": 114.2932,
+          "lat": 30.5478,
+          "exclude_radius_m": 20
+        }
+      }
+    },
+    {
+      "id": "wuhan_yangtze_bridge",
+      "name": "武汉长江大桥",
+      "tier": 0,
+      "lon": 114.2847,
+      "lat": 30.55143,
+      "start_lon": 114.2791,
+      "start_lat": 30.5546,
+      "end_lon": 114.2908,
+      "end_lat": 30.5493,
+      "approach_start_lon": 114.27454,
+      "approach_start_lat": 30.55668,
+      "approach_end_lon": 114.29524,
+      "approach_end_lat": 30.54731,
+      "exclude_radius_m": 40,
+      "bridge_type": "double_deck_truss",
+      "deck_elevation_m": 46.5,
+      "width_m": 22.5,
+      "category": "hero_bridge",
+      "glb_override": "models/wuhan_yangtze_bridge.glb"
+    },
+    {
+      "id": "guishan_tv_tower",
+      "name": "龟山电视塔",
+      "tier": 0,
+      "lon": 114.27508,
+      "lat": 30.55802,
+      "exclude_radius_m": 60,
+      "height_m": 221.2,
+      "category": "hero_tower",
+      "glb_override": "models/guishan_tv_tower.glb"
+    },
+    {
+      "id": "qingchuan_pavilion",
+      "name": "晴川阁",
+      "tier": 0,
+      "lon": 114.27989,
+      "lat": 30.55866,
+      "exclude_radius_m": 65,
+      "rotation_deg": -28,
+      "height_m": 24.0,
+      "category": "hero_heritage",
+      "glb_override": "models/qingchuan_pavilion.glb"
+    },
+    {
+      "id": "yingwuzhou_bridge",
+      "name": "鹦鹉洲长江大桥",
+      "tier": 0,
+      "lon": 114.2752,
+      "lat": 30.5337,
+      "start_lon": 114.264,
+      "start_lat": 30.5376,
+      "end_lon": 114.2865,
+      "end_lat": 30.5298,
+      "approach_start_lon": 114.258,
+      "approach_start_lat": 30.54014,
+      "approach_end_lon": 114.29239,
+      "approach_end_lat": 30.52816,
+      "exclude_radius_m": 40,
+      "bridge_type": "three_pylon_orange_suspension",
+      "deck_elevation_m": 45.0,
+      "width_m": 32.0,
+      "category": "hero_bridge",
+      "glb_override": "models/yingwuzhou_bridge.glb"
+    },
+    {
+      "id": "wuhan_greenland_center",
+      "name": "武汉绿地中心",
+      "tier": 0,
+      "lon": 114.3174,
+      "lat": 30.5858,
+      "exclude_radius_m": 95,
+      "rotation_deg": 24,
+      "height_m": 475.6,
+      "category": "hero_supertall",
+      "glb_override": "models/wuhan_greenland_center.glb"
+    },
+    {
+      "id": "jianghan_customs",
+      "name": "江汉关大楼",
+      "tier": 0,
+      "lon": 114.29202,
+      "lat": 30.5786,
+      "exclude_radius_m": 48,
+      "rotation_deg": -38,
+      "height_m": 46.3,
+      "category": "hero_heritage",
+      "glb_override": "models/jianghan_customs.glb"
+    },
+    {
+      "id": "qintai_grand_theater",
+      "name": "琴台大剧院",
+      "tier": 0,
+      "lon": 114.25392,
+      "lat": 30.5634,
+      "exclude_radius_m": 110,
+      "rotation_deg": -8,
+      "height_m": 42.0,
+      "category": "hero_modern",
+      "glb_override": "models/qintai_grand_theater.glb"
+    },
+    {
+      "id": "chutiantai",
+      "name": "东湖磨山楚天台",
+      "tier": 0,
+      "lon": 114.41069,
+      "lat": 30.55348,
+      "exclude_radius_m": 85,
+      "rotation_deg": 12,
+      "height_m": 35.3,
+      "category": "hero_heritage",
+      "glb_override": "models/chutiantai.glb"
+    },
+    {
+      "id": "whu_old_dormitory",
+      "name": "武汉大学老斋舍与樱顶老图",
+      "tier": 0,
+      "lon": 114.35817,
+      "lat": 30.54253,
+      "exclude_radius_m": 115,
+      "rotation_deg": 18,
+      "height_m": 26.0,
+      "archway_lon": 114.3526,
+      "archway_lat": 30.5301,
+      "category": "hero_heritage",
+      "glb_override": "models/whu_old_dormitory.glb"
+    },
+    {
+      "id": "wuchang_red_building",
+      "name": "辛亥革命武昌起义纪念馆（红楼）",
+      "tier": 0,
+      "lon": 114.2994,
+      "lat": 30.5431,
+      "exclude_radius_m": 75,
+      "rotation_deg": 0,
+      "height_m": 22.0,
+      "category": "hero_heritage",
+      "glb_override": "models/wuchang_red_building.glb"
+    },
+    {
+      "id": "hubei_provincial_museum",
+      "name": "湖北省博物馆",
+      "tier": 0,
+      "lon": 114.35994,
+      "lat": 30.5639,
+      "exclude_radius_m": 125,
+      "rotation_deg": 0,
+      "height_m": 32.0,
+      "category": "hero_heritage",
+      "glb_override": "models/hubei_provincial_museum.glb"
+    },
+    {
+      "id": "optics_valley_galaxy",
+      "name": "光谷广场星河雕塑",
+      "tier": 0,
+      "lon": 114.39363,
+      "lat": 30.50839,
+      "exclude_radius_m": 105,
+      "rotation_deg": 0,
+      "height_m": 40.0,
+      "category": "hero_modern",
+      "glb_override": "models/optics_valley_galaxy.glb"
+    },
+    {
+      "id": "bagong_house",
+      "name": "巴公房子",
+      "tier": 0,
+      "lon": 114.29424,
+      "lat": 30.58841,
+      "exclude_radius_m": 45,
+      "rotation_deg": -35,
+      "height_m": 21.0,
+      "category": "hero_heritage",
+      "glb_override": "models/bagong_house.glb"
+    },
+    {
+      "id": "lingbomen_pier",
+      "name": "东湖凌波门栈桥",
+      "tier": 0,
+      "lon": 114.3642,
+      "lat": 30.5492,
+      "exclude_radius_m": 35,
+      "rotation_deg": 24,
+      "height_m": 3.5,
+      "category": "hero_scenic",
+      "glb_override": "models/lingbomen_pier.glb"
+    }
+  ],
+  "tier1_bridges": [
+    {
+      "id": "second_yangtze_bridge",
+      "name": "武汉长江二桥",
+      "type": "cable_stayed_twin",
+      "color": "#d8dde3",
+      "start_lon": 114.30077,
+      "start_lat": 30.61694,
+      "end_lon": 114.3248,
+      "end_lat": 30.6025,
+      "deck_elevation_m": 46.0,
+      "width_m": 28.0,
+      "pylon_height_m": 115.0
+    },
+    {
+      "id": "erqi_bridge",
+      "name": "二七长江大桥",
+      "type": "cable_stayed_triple",
+      "color": "#cfd6de",
+      "start_lon": 114.33066,
+      "start_lat": 30.63563,
+      "end_lon": 114.3521,
+      "end_lat": 30.62014,
+      "deck_elevation_m": 46.0,
+      "width_m": 30.0,
+      "pylon_height_m": 155.0
+    },
+    {
+      "id": "yangsigang_bridge",
+      "name": "杨泗港长江大桥",
+      "type": "golden_suspension",
+      "color": "#d8a328",
+      "start_lon": 114.2474,
+      "start_lat": 30.51569,
+      "end_lon": 114.27024,
+      "end_lat": 30.50099,
+      "deck_elevation_m": 47.0,
+      "width_m": 32.0,
+      "pylon_height_m": 175.0
+    },
+    {
+      "id": "qingchuan_bridge",
+      "name": "晴川桥（彩虹桥）",
+      "type": "red_arch",
+      "color": "#c93b2b",
+      "start_lon": 114.2764,
+      "start_lat": 30.56902,
+      "end_lon": 114.28059,
+      "end_lat": 30.56389,
+      "deck_elevation_m": 31.0,
+      "width_m": 22.0,
+      "pylon_height_m": 58.0
+    },
+    {
+      "id": "jianghan_first_bridge",
+      "name": "江汉一桥",
+      "type": "steel_arch",
+      "color": "#8e9ba8",
+      "start_lon": 114.2686,
+      "start_lat": 30.5646,
+      "end_lon": 114.2716,
+      "end_lat": 30.5702,
+      "deck_elevation_m": 29.0,
+      "width_m": 20.0,
+      "pylon_height_m": 36.0
+    },
+    {
+      "id": "yuehu_bridge",
+      "name": "月湖桥",
+      "type": "cable_stayed_twin",
+      "color": "#d8dde3",
+      "start_lon": 114.24141,
+      "start_lat": 30.56441,
+      "end_lon": 114.24561,
+      "end_lat": 30.57031,
+      "deck_elevation_m": 32.0,
+      "width_m": 24.0,
+      "pylon_height_m": 78.0
+    },
+    {
+      "id": "zhiyin_bridge",
+      "name": "知音桥（江汉二桥）",
+      "type": "girder",
+      "color": "#a8b2bd",
+      "start_lon": 114.21135,
+      "start_lat": 30.576,
+      "end_lon": 114.21519,
+      "end_lat": 30.58011,
+      "deck_elevation_m": 28.0,
+      "width_m": 22.0,
+      "pylon_height_m": 30.0
+    },
+    {
+      "id": "gutian_bridge",
+      "name": "古田桥",
+      "type": "pale_blue_suspension",
+      "color": "#7fb2cc",
+      "start_lon": 114.18,
+      "start_lat": 30.58748,
+      "end_lon": 114.18199,
+      "end_lat": 30.58974,
+      "deck_elevation_m": 33.0,
+      "width_m": 26.0,
+      "pylon_height_m": 82.0
+    },
+    {
+      "id": "shahu_bridge",
+      "name": "沙湖大桥",
+      "type": "girder",
+      "color": "#b4bec8",
+      "start_lon": 114.31768,
+      "start_lat": 30.57231,
+      "end_lon": 114.33193,
+      "end_lat": 30.56201,
+      "deck_elevation_m": 27.0,
+      "width_m": 24.0,
+      "pylon_height_m": 28.0
+    }
+  ],
+  "ferry_routes": [
+    {
+      "id": "wuhan_ferry_central",
+      "name": "武汉关—中华路轮渡",
+      "vessel_type": "ferry",
+      "speed_mps": 9.5,
+      "water_level_m": 16.2,
+      "points": [
+        [
+          114.28855,
+          30.57665
+        ],
+        [
+          114.29275,
+          30.56845
+        ],
+        [
+          114.29425,
+          30.56065
+        ],
+        [
+          114.29255,
+          30.55525
+        ]
+      ]
+    },
+    {
+      "id": "zhiyinhao_cruise",
+      "name": "知音号两江夜游船",
+      "vessel_type": "cruise",
+      "speed_mps": 7.5,
+      "water_level_m": 16.2,
+      "points": [
+        [
+          114.30025,
+          30.59695
+        ],
+        [
+          114.29525,
+          30.58245
+        ],
+        [
+          114.28875,
+          30.56795
+        ],
+        [
+          114.28225,
+          30.55345
+        ],
+        [
+          114.27725,
+          30.53945
+        ],
+        [
+          114.28275,
+          30.54745
+        ],
+        [
+          114.29125,
+          30.56645
+        ],
+        [
+          114.29925,
+          30.58545
+        ]
+      ]
+    },
+    {
+      "id": "yangtze_cargo_north",
+      "name": "长江主航道江轮",
+      "vessel_type": "cargo",
+      "speed_mps": 8.0,
+      "water_level_m": 16.2,
+      "points": [
+        [
+          114.27225,
+          30.51645
+        ],
+        [
+          114.27775,
+          30.53345
+        ],
+        [
+          114.28395,
+          30.55145
+        ],
+        [
+          114.29155,
+          30.57045
+        ],
+        [
+          114.30225,
+          30.59145
+        ],
+        [
+          114.31575,
+          30.61045
+        ]
+      ]
+    },
+    {
+      "id": "hanjiang_boat",
+      "name": "汉江游船",
+      "vessel_type": "ferry",
+      "speed_mps": 6.5,
+      "water_level_m": 16.6,
+      "points": [
+        [
+          114.24675,
+          30.56995
+        ],
+        [
+          114.25975,
+          30.56825
+        ],
+        [
+          114.27155,
+          30.56705
+        ],
+        [
+          114.28125,
+          30.56645
+        ]
+      ]
+    },
+    {
+      "id": "east_lake_huafang_1",
+      "name": "东湖楚风画舫（听涛—磨山线）",
+      "vessel_type": "huafang",
+      "speed_mps": 5.5,
+      "water_level_m": 19.6,
+      "points": [
+        [
+          114.37025,
+          30.56945
+        ],
+        [
+          114.37675,
+          30.56145
+        ],
+        [
+          114.38325,
+          30.55495
+        ],
+        [
+          114.39225,
+          30.55165
+        ]
+      ]
+    },
+    {
+      "id": "east_lake_huafang_2",
+      "name": "东湖楚风画舫（凌波门—落雁线）",
+      "vessel_type": "huafang",
+      "speed_mps": 5.2,
+      "water_level_m": 19.6,
+      "points": [
+        [
+          114.36925,
+          30.55195
+        ],
+        [
+          114.38025,
+          30.55645
+        ],
+        [
+          114.39325,
+          30.56445
+        ],
+        [
+          114.40975,
+          30.57195
+        ]
+      ]
+    }
+  ],
+  "dock_shortcuts": [
+    "liangjiang_panorama",
+    "yellow_crane_tower",
+    "yangtze_bridge",
+    "east_lake_greenway",
+    "hankou_riverfront",
+    "qintai_moonlake",
+    "optics_valley_square"
+  ],
+  "districts": [
+    "全部",
+    "两江四岸",
+    "武昌古城",
+    "汉口风貌",
+    "汉阳龟蛇",
+    "东湖生态",
+    "跨江大桥",
+    "高校人文",
+    "光谷新城"
+  ],
+  "viewpoints": [
+    {
+      "id": "liangjiang_panorama",
+      "name": "两江全景",
+      "district": "两江四岸",
+      "subdistrict": "两江交汇 · 龟蛇锁大江",
+      "description": "俯瞰长江与汉江在南岸嘴相汇，龟山与蛇山隔江对峙，三镇天际线铺展于江岸。",
+      "target_lon": 114.286,
+      "target_lat": 30.5565,
+      "target_alt": 42,
+      "camera_lon": 114.2685,
+      "camera_lat": 30.5315,
+      "camera_alt": 640,
+      "dock_icon": "panorama"
+    },
+    {
+      "id": "yellow_crane_tower",
+      "name": "黄鹤楼",
+      "district": "武昌古城",
+      "subdistrict": "武昌 · 蛇山之巅",
+      "description": "五层四边八角攒尖金顶凌空矗立蛇山，层叠飞檐西望长江大桥与龟山电视塔。",
+      "target_lon": 114.29705,
+      "target_lat": 30.54708,
+      "target_alt": 94.0,
+      "camera_lon": 114.29842527,
+      "camera_lat": 30.54664717,
+      "camera_alt": 118.0,
+      "dock_icon": "pagoda"
+    },
+    {
+      "id": "yangtze_bridge",
+      "name": "长江大桥",
+      "district": "跨江大桥",
+      "subdistrict": "武昌—汉阳 · 万里长江第一桥",
+      "description": "双层公铁钢桁架长虹卧波，东西两座民族风桥头堡联结龟蛇两山。",
+      "target_lon": 114.2848,
+      "target_lat": 30.5518,
+      "target_alt": 50,
+      "camera_lon": 114.2945,
+      "camera_lat": 30.5612,
+      "camera_alt": 235,
+      "dock_icon": "bridge"
+    },
+    {
+      "id": "east_lake_greenway",
+      "name": "东湖绿道",
+      "district": "东湖生态",
+      "subdistrict": "东湖 · 湖中道与磨山",
+      "description": "湖中道长堤穿湖而过，垂柳拱桥串联九女墩、湖心亭与苍翠磨山半岛。",
+      "target_lon": 114.3915,
+      "target_lat": 30.5695,
+      "target_alt": 26,
+      "camera_lon": 114.3775,
+      "camera_lat": 30.5815,
+      "camera_alt": 275,
+      "dock_icon": "lake"
+    },
+    {
+      "id": "hankou_riverfront",
+      "name": "汉口江滩",
+      "district": "汉口风貌",
+      "subdistrict": "江岸 · 沿江大道与江汉关",
+      "description": "亲水石砌驳岸与芦苇江滩递进防洪堤，背后是百年欧陆历史建筑与摩天群落。",
+      "target_lon": 114.2925,
+      "target_lat": 30.58,
+      "target_alt": 34,
+      "camera_lon": 114.3035,
+      "camera_lat": 30.5738,
+      "camera_alt": 225,
+      "dock_icon": "skyline"
+    },
+    {
+      "id": "qintai_moonlake",
+      "name": "琴台月湖",
+      "district": "汉阳龟蛇",
+      "subdistrict": "汉阳 · 月湖北岸",
+      "description": "展翼纯白屋顶的琴台大剧院临月湖而立，西依梅子山、东望龟山青脊。",
+      "target_lon": 114.2545,
+      "target_lat": 30.5632,
+      "target_alt": 32,
+      "camera_lon": 114.248,
+      "camera_lat": 30.5572,
+      "camera_alt": 205,
+      "dock_icon": "theater"
+    },
+    {
+      "id": "optics_valley_square",
+      "name": "光谷广场",
+      "district": "光谷新城",
+      "subdistrict": "东湖高新 · 星河广场",
+      "description": "七条银白色钢龙骨环绕中央草坪，高低起伏的网架在夜间点亮，勾勒出「星河」的轮廓。",
+      "target_lon": 114.3936,
+      "target_lat": 30.5084,
+      "target_alt": 46,
+      "camera_lon": 114.39265,
+      "camera_lat": 30.50755,
+      "camera_alt": 92,
+      "dock_icon": "modern"
+    },
+    {
+      "id": "nananzui",
+      "name": "南岸嘴",
+      "district": "两江四岸",
+      "subdistrict": "汉阳 · 两江交汇原点",
+      "description": "汉江清流与长江浩荡在此泾渭交融，阶梯亲水半岛直面三镇核心天际线。",
+      "target_lon": 114.27995,
+      "target_lat": 30.56425,
+      "target_alt": 22,
+      "camera_lon": 114.28925,
+      "camera_lat": 30.56745,
+      "camera_alt": 180
+    },
+    {
+      "id": "wuhan_greenland",
+      "name": "武汉绿地中心",
+      "district": "两江四岸",
+      "subdistrict": "武昌滨江 · 摩天天际线",
+      "description": "流线三瓣退台玻璃巨塔屹立武昌江岸，引领两江四岸超高层天际线群落。",
+      "target_lon": 114.3174,
+      "target_lat": 30.5858,
+      "target_alt": 210,
+      "camera_lon": 114.303,
+      "camera_lat": 30.591,
+      "camera_alt": 470
+    },
+    {
+      "id": "wuchang_riverfront",
+      "name": "武昌江滩",
+      "district": "两江四岸",
+      "subdistrict": "武昌 · 临江大道滨江带",
+      "description": "宽阔亲水绿带沿长江东岸延展，隔江遥望汉口租界百年建筑群。",
+      "target_lon": 114.30125,
+      "target_lat": 30.57545,
+      "target_alt": 28,
+      "camera_lon": 114.29075,
+      "camera_lat": 30.57845,
+      "camera_alt": 220
+    },
+    {
+      "id": "hanyang_riverfront",
+      "name": "汉阳江滩",
+      "district": "两江四岸",
+      "subdistrict": "汉阳 · 大禹神话园",
+      "description": "龟山南麓江岸绿带连接长江大桥与鹦鹉洲大桥，阶梯护坡临水开阔。",
+      "target_lon": 114.27425,
+      "target_lat": 30.54445,
+      "target_alt": 26,
+      "camera_lon": 114.28675,
+      "camera_lat": 30.54095,
+      "camera_alt": 240
+    },
+    {
+      "id": "qingshan_riverfront",
+      "name": "青山江滩",
+      "district": "两江四岸",
+      "subdistrict": "青山 · 生态缓坡江滩",
+      "description": "草坡缓堤与湿地绿廊交织的现代化海绵江滩，远眺二七长江大桥。",
+      "target_lon": 114.35875,
+      "target_lat": 30.63445,
+      "target_alt": 28,
+      "camera_lon": 114.34375,
+      "camera_lat": 30.63995,
+      "camera_alt": 280
+    },
+    {
+      "id": "sheshan_axis",
+      "name": "蛇山公园全景",
+      "district": "武昌古城",
+      "subdistrict": "武昌 · 蛇山脊线",
+      "description": "自白云阁西望黄鹤楼、胜像宝塔与长江大桥，一条绿脊串联千年江城文脉。",
+      "target_lon": 114.29725,
+      "target_lat": 30.54705,
+      "target_alt": 85,
+      "camera_lon": 114.30655,
+      "camera_lat": 30.54565,
+      "camera_alt": 240
+    },
+    {
+      "id": "baiyun_pavilion",
+      "name": "白云阁",
+      "district": "武昌古城",
+      "subdistrict": "武昌 · 蛇山东峰",
+      "description": "掩映于蛇山古松之间的四层攒尖阁楼，与黄鹤楼遥相呼应。",
+      "target_lon": 114.30145,
+      "target_lat": 30.54695,
+      "target_alt": 76,
+      "camera_lon": 114.30525,
+      "camera_lat": 30.54445,
+      "camera_alt": 165
+    },
+    {
+      "id": "wuchang_red_building",
+      "name": "辛亥革命红楼",
+      "district": "武昌古城",
+      "subdistrict": "武昌 · 阅马场首义广场",
+      "description": "红砖拱券回廊与中央时钟坡顶在蛇山南麓铺开庄严轴线。",
+      "target_lon": 114.2994,
+      "target_lat": 30.5431,
+      "target_alt": 38,
+      "camera_lon": 114.2994,
+      "camera_lat": 30.5382,
+      "camera_alt": 155
+    },
+    {
+      "id": "tanhualin",
+      "name": "昙华林历史街区",
+      "district": "武昌古城",
+      "subdistrict": "武昌 · 凤凰山南麓",
+      "description": "青砖黛瓦与近代红砖老宅错落蜿蜒，保留武昌古城细腻巷陌肌理。",
+      "target_lon": 114.30725,
+      "target_lat": 30.55325,
+      "target_alt": 34,
+      "camera_lon": 114.30225,
+      "camera_lat": 30.55665,
+      "camera_alt": 190
+    },
+    {
+      "id": "hubu_alley",
+      "name": "户部巷与中华路",
+      "district": "武昌古城",
+      "subdistrict": "武昌 · 司门口老城",
+      "description": "紧邻长江大桥引桥与武昌江滩的传统里巷，低密青瓦街区烟火浓郁。",
+      "target_lon": 114.29295,
+      "target_lat": 30.55195,
+      "target_alt": 30,
+      "camera_lon": 114.28725,
+      "camera_lat": 30.55665,
+      "camera_alt": 185
+    },
+    {
+      "id": "baotong_temple",
+      "name": "宝通禅寺与洪山",
+      "district": "武昌古城",
+      "subdistrict": "武昌 · 洪山南麓",
+      "description": "古刹殿宇与洪山宝塔依山拾级而上，掩映在城中苍翠林海之间。",
+      "target_lon": 114.33225,
+      "target_lat": 30.53245,
+      "target_alt": 52,
+      "camera_lon": 114.32875,
+      "camera_lat": 30.52595,
+      "camera_alt": 225
+    },
+    {
+      "id": "ziyang_lake",
+      "name": "紫阳公园",
+      "district": "武昌古城",
+      "subdistrict": "武昌 · 紫阳湖畔",
+      "description": "首义广场南侧的古典园林湖泊，亭台湖岛点缀古城街区。",
+      "target_lon": 114.30225,
+      "target_lat": 30.53695,
+      "target_alt": 26,
+      "camera_lon": 114.29675,
+      "camera_lat": 30.53195,
+      "camera_alt": 200
+    },
+    {
+      "id": "jianghan_customs",
+      "name": "江汉关大楼",
+      "district": "汉口风貌",
+      "subdistrict": "江汉 · 沿江大道口",
+      "description": "花岗岩古典柱廊与铜绿穹顶钟楼见证百年汉口开埠风云。",
+      "target_lon": 114.29202,
+      "target_lat": 30.5786,
+      "target_alt": 44,
+      "camera_lon": 114.2968,
+      "camera_lat": 30.5752,
+      "camera_alt": 148
+    },
+    {
+      "id": "bagong_house",
+      "name": "巴公房子与黎黄陂路",
+      "district": "汉口风貌",
+      "subdistrict": "江岸 · 历史风貌核心",
+      "description": "标志性三角形红砖老建筑领衔汉口历史街区，坡屋顶与林荫斜街层次分明。",
+      "target_lon": 114.29424,
+      "target_lat": 30.58841,
+      "target_alt": 34,
+      "camera_lon": 114.298,
+      "camera_lat": 30.5855,
+      "camera_alt": 145
+    },
+    {
+      "id": "jianghan_road",
+      "name": "江汉路步行街",
+      "district": "汉口风貌",
+      "subdistrict": "江汉 · 百年商街",
+      "description": "从江汉关向西北延伸的近代折衷主义商业建筑群，街廓致密生动。",
+      "target_lon": 114.28325,
+      "target_lat": 30.58295,
+      "target_alt": 32,
+      "camera_lon": 114.28825,
+      "camera_lat": 30.57865,
+      "camera_alt": 215
+    },
+    {
+      "id": "wuhan_tiandi",
+      "name": "武汉天地与永清商务区",
+      "district": "汉口风貌",
+      "subdistrict": "江岸 · 二桥南侧滨江",
+      "description": "低密里份风貌与超高层摩天塔楼共生于汉口滨江核心带。",
+      "target_lon": 114.29925,
+      "target_lat": 30.60445,
+      "target_alt": 78,
+      "camera_lon": 114.30925,
+      "camera_lat": 30.59945,
+      "camera_alt": 320
+    },
+    {
+      "id": "jiefang_park",
+      "name": "解放公园",
+      "district": "汉口风貌",
+      "subdistrict": "江岸 · 城市绿肺",
+      "description": "繁茂林冠、曲水湿地与林荫步道在汉口腹地开辟出静谧绿洲。",
+      "target_lon": 114.29125,
+      "target_lat": 30.61095,
+      "target_alt": 28,
+      "camera_lon": 114.28475,
+      "camera_lat": 30.60445,
+      "camera_alt": 265
+    },
+    {
+      "id": "zhongshan_park",
+      "name": "中山公园与武广商圈",
+      "district": "汉口风貌",
+      "subdistrict": "江汉 · 解放大道中段",
+      "description": "百年园林绿意与解放大道现代高楼群交相辉映。",
+      "target_lon": 114.26825,
+      "target_lat": 30.58795,
+      "target_alt": 35,
+      "camera_lon": 114.26175,
+      "camera_lat": 30.58195,
+      "camera_alt": 270
+    },
+    {
+      "id": "hankou_cbd",
+      "name": "武汉中央商务区",
+      "district": "汉口风貌",
+      "subdistrict": "江汉 · 王家墩金融城",
+      "description": "密集玻璃幕墙高层阵列构成汉口西北部现代化天际线。",
+      "target_lon": 114.24675,
+      "target_lat": 30.59895,
+      "target_alt": 85,
+      "camera_lon": 114.23675,
+      "camera_lat": 30.59145,
+      "camera_alt": 350
+    },
+    {
+      "id": "guishan_tv_tower",
+      "name": "龟山电视塔",
+      "district": "汉阳龟蛇",
+      "subdistrict": "汉阳 · 龟山主峰",
+      "description": "纤细高耸的混凝土塔身与观光球体雄踞龟山之巅，俯瞰两江交汇全景。",
+      "target_lon": 114.27508,
+      "target_lat": 30.55802,
+      "target_alt": 170,
+      "camera_lon": 114.284,
+      "camera_lat": 30.5525,
+      "camera_alt": 330
+    },
+    {
+      "id": "qingchuan_pavilion",
+      "name": "晴川阁",
+      "district": "汉阳龟蛇",
+      "subdistrict": "汉阳 · 禹功矶临江",
+      "description": "楚天第一名楼踞临江矶石，朱柱重檐隔江与黄鹤楼遥遥相望。",
+      "target_lon": 114.27989,
+      "target_lat": 30.55866,
+      "target_alt": 44,
+      "camera_lon": 114.2848,
+      "camera_lat": 30.5572,
+      "camera_alt": 135
+    },
+    {
+      "id": "guqintai",
+      "name": "古琴台",
+      "district": "汉阳龟蛇",
+      "subdistrict": "汉阳 · 龟山西麓月湖畔",
+      "description": "高山流水知音故地隐于竹林黛瓦与月湖碧水之间。",
+      "target_lon": 114.25995,
+      "target_lat": 30.55665,
+      "target_alt": 32,
+      "camera_lon": 114.25495,
+      "camera_lat": 30.55295,
+      "camera_alt": 175
+    },
+    {
+      "id": "guiyuan_temple",
+      "name": "归元禅寺",
+      "district": "汉阳龟蛇",
+      "subdistrict": "汉阳 · 翠微路古城",
+      "description": "青瓦飞檐院落层叠规整，构成汉阳传统礼佛建筑组群。",
+      "target_lon": 114.25625,
+      "target_lat": 30.54925,
+      "target_alt": 32,
+      "camera_lon": 114.25075,
+      "camera_lat": 30.54495,
+      "camera_alt": 195
+    },
+    {
+      "id": "moshui_lake",
+      "name": "墨水湖湿地公园",
+      "district": "汉阳龟蛇",
+      "subdistrict": "汉阳 · 环湖绿道",
+      "description": "开阔湖面与半岛湿地环绕汉阳新城，林荫栈道蜿蜒于水岸之间。",
+      "target_lon": 114.22875,
+      "target_lat": 30.53595,
+      "target_alt": 25,
+      "camera_lon": 114.23875,
+      "camera_lat": 30.52745,
+      "camera_alt": 340
+    },
+    {
+      "id": "chutiantai",
+      "name": "磨山楚天台",
+      "district": "东湖生态",
+      "subdistrict": "东湖 · 磨山主峰",
+      "description": "楚风重檐大殿端坐磨山之巅，石阶林海直落东湖万顷碧波。",
+      "target_lon": 114.41069,
+      "target_lat": 30.55348,
+      "target_alt": 126,
+      "camera_lon": 114.4025,
+      "camera_lat": 30.5578,
+      "camera_alt": 245
+    },
+    {
+      "id": "tingtao_scenic",
+      "name": "听涛景区与行吟阁",
+      "district": "东湖生态",
+      "subdistrict": "东湖 · 西北半岛",
+      "description": "绿荫半岛与曲岸湖湾探入郭郑湖面，与湖中道起点紧密相连。",
+      "target_lon": 114.36655,
+      "target_lat": 30.57545,
+      "target_alt": 28,
+      "camera_lon": 114.37675,
+      "camera_lat": 30.57045,
+      "camera_alt": 255
+    },
+    {
+      "id": "jiunudun_island",
+      "name": "九女墩与湖心亭",
+      "district": "东湖生态",
+      "subdistrict": "东湖 · 湖中道中段",
+      "description": "苍翠孤岛浮于湖心，两侧堤道水杉成行、拱桥连通碧水。",
+      "target_lon": 114.38255,
+      "target_lat": 30.56225,
+      "target_alt": 28,
+      "camera_lon": 114.37695,
+      "camera_lat": 30.55545,
+      "camera_alt": 205
+    },
+    {
+      "id": "moshan_cherry_garden",
+      "name": "磨山樱花园",
+      "district": "东湖生态",
+      "subdistrict": "东湖 · 磨山南麓",
+      "description": "淡粉樱花林簇与常绿松柏交织于半岛湖湾，亭台点缀其间。",
+      "target_lon": 114.39775,
+      "target_lat": 30.54995,
+      "target_alt": 42,
+      "camera_lon": 114.39125,
+      "camera_lat": 30.54545,
+      "camera_alt": 180
+    },
+    {
+      "id": "lingbomen",
+      "name": "凌波门栈桥",
+      "district": "东湖生态",
+      "subdistrict": "东湖 · 珞珈山北岸",
+      "description": "亲水栈桥深入东湖水面，背倚珞珈山密林与武汉大学绿瓦群落。",
+      "target_lon": 114.3642,
+      "target_lat": 30.5492,
+      "target_alt": 24,
+      "camera_lon": 114.3688,
+      "camera_lat": 30.5532,
+      "camera_alt": 135
+    },
+    {
+      "id": "luoyan_scenic",
+      "name": "落雁岛群与郊野道",
+      "district": "东湖生态",
+      "subdistrict": "东湖 · 团湖湿地",
+      "description": "郊野长堤、水杉湿地与星罗棋布的生态湖岛展现东湖野趣画卷。",
+      "target_lon": 114.42375,
+      "target_lat": 30.57595,
+      "target_alt": 26,
+      "camera_lon": 114.41225,
+      "camera_lat": 30.56645,
+      "camera_alt": 310
+    },
+    {
+      "id": "shahu_park",
+      "name": "沙湖公园与九曲桥",
+      "district": "东湖生态",
+      "subdistrict": "武昌 · 内沙湖湖心岛",
+      "description": "城中碧湖环抱翠岛九曲桥，四周现代商务楼宇倒映湖面。",
+      "target_lon": 114.33155,
+      "target_lat": 30.57165,
+      "target_alt": 25,
+      "camera_lon": 114.32425,
+      "camera_lat": 30.56595,
+      "camera_alt": 230
+    },
+    {
+      "id": "chuhe_hanjie",
+      "name": "楚河汉街",
+      "district": "东湖生态",
+      "subdistrict": "武昌 · 连通沙湖与东湖",
+      "description": "人工运河蜿蜒串联东湖与沙湖，两岸红砖民国风商街与现代高楼交织。",
+      "target_lon": 114.34025,
+      "target_lat": 30.55925,
+      "target_alt": 30,
+      "camera_lon": 114.33375,
+      "camera_lat": 30.55395,
+      "camera_alt": 220
+    },
+    {
+      "id": "nanhu_panorama",
+      "name": "南湖全景",
+      "district": "东湖生态",
+      "subdistrict": "洪山 · 城南大湖",
+      "description": "曲折开阔的南湖水域与高校半岛、现代居住组团相依相融。",
+      "target_lon": 114.34975,
+      "target_lat": 30.48845,
+      "target_alt": 25,
+      "camera_lon": 114.33675,
+      "camera_lat": 30.47645,
+      "camera_alt": 420
+    },
+    {
+      "id": "yingwuzhou_bridge",
+      "name": "鹦鹉洲长江大桥",
+      "district": "跨江大桥",
+      "subdistrict": "汉阳—武昌 · 三塔悬索桥",
+      "description": "国际橘红三塔四跨悬索桥凌空飞架长江，成为武汉最具辨识度的现代桥景。",
+      "target_lon": 114.2752,
+      "target_lat": 30.5337,
+      "target_alt": 62,
+      "camera_lon": 114.2875,
+      "camera_lat": 30.5435,
+      "camera_alt": 270
+    },
+    {
+      "id": "second_yangtze_bridge",
+      "name": "武汉长江二桥",
+      "district": "跨江大桥",
+      "subdistrict": "汉口—武昌 · 双塔斜拉桥",
+      "description": "修长双塔与扇形斜拉索横跨长江主槽，毗邻绿地中心与汉口滨江。",
+      "target_lon": 114.31195,
+      "target_lat": 30.60405,
+      "target_alt": 62,
+      "camera_lon": 114.30025,
+      "camera_lat": 30.59445,
+      "camera_alt": 310
+    },
+    {
+      "id": "erqi_bridge",
+      "name": "二七长江大桥",
+      "district": "跨江大桥",
+      "subdistrict": "江岸—青山 · 三塔斜拉桥",
+      "description": "三座花瓶形主塔并列大江之上，连接汉口二七滨江与青山江滩。",
+      "target_lon": 114.33035,
+      "target_lat": 30.62365,
+      "target_alt": 68,
+      "camera_lon": 114.31625,
+      "camera_lat": 30.61295,
+      "camera_alt": 340
+    },
+    {
+      "id": "yangsigang_bridge",
+      "name": "杨泗港长江大桥",
+      "district": "跨江大桥",
+      "subdistrict": "汉阳—武昌 · 金秋黄双层悬索",
+      "description": "单跨过江的金秋黄双层悬索桥气势恢宏，主缆在江天间划出优雅弧线。",
+      "target_lon": 114.25785,
+      "target_lat": 30.49545,
+      "target_alt": 72,
+      "camera_lon": 114.27225,
+      "camera_lat": 30.50695,
+      "camera_alt": 340
+    },
+    {
+      "id": "qingchuan_rainbow_bridge",
+      "name": "晴川桥与汉江桥群",
+      "district": "跨江大桥",
+      "subdistrict": "汉口—汉阳 · 汉江入江口",
+      "description": "朱红钢拱晴川桥与江汉一桥、月湖桥次第跨越汉江，南望龟山北眺汉正街。",
+      "target_lon": 114.27625,
+      "target_lat": 30.56745,
+      "target_alt": 38,
+      "camera_lon": 114.28525,
+      "camera_lat": 30.56495,
+      "camera_alt": 215
+    },
+    {
+      "id": "whu_cherry_castle",
+      "name": "武汉大学老斋舍与樱顶",
+      "district": "高校人文",
+      "subdistrict": "武昌 · 珞珈山北坡",
+      "description": "绿琉璃瓦歇山顶民国建筑顺珞珈山势层层叠起，粉樱簇拥百步梯与老图书馆。",
+      "target_lon": 114.35817,
+      "target_lat": 30.54253,
+      "target_alt": 82,
+      "camera_lon": 114.3545,
+      "camera_lat": 30.5468,
+      "camera_alt": 195
+    },
+    {
+      "id": "whu_archway",
+      "name": "国立武汉大学牌坊",
+      "district": "高校人文",
+      "subdistrict": "武昌 · 珞珈山南门",
+      "description": "典雅冲天牌坊矗立广场中轴，背后珞珈山苍翠林冠如屏展开。",
+      "target_lon": 114.35255,
+      "target_lat": 30.53005,
+      "target_alt": 34,
+      "camera_lon": 114.35175,
+      "camera_lat": 30.52525,
+      "camera_alt": 145
+    },
+    {
+      "id": "hubei_museum",
+      "name": "湖北省博物馆",
+      "district": "高校人文",
+      "subdistrict": "武昌 · 东湖西岸",
+      "description": "高台大屋顶楚风殿堂对称列阵，展现深厚荆楚礼乐文化气度。",
+      "target_lon": 114.35994,
+      "target_lat": 30.5639,
+      "target_alt": 38,
+      "camera_lon": 114.354,
+      "camera_lat": 30.56,
+      "camera_alt": 185
+    },
+    {
+      "id": "hust_yujia_hill",
+      "name": "华中科技大学与喻家山",
+      "district": "高校人文",
+      "subdistrict": "洪山 · 喻家山南麓",
+      "description": "森林大学藏身喻家山苍翠南麓，规整校园林荫轴线与现代实验楼群交融。",
+      "target_lon": 114.40975,
+      "target_lat": 30.51695,
+      "target_alt": 46,
+      "camera_lon": 114.40575,
+      "camera_lat": 30.50695,
+      "camera_alt": 310
+    },
+    {
+      "id": "optics_valley_corridor",
+      "name": "光谷科创走廊",
+      "district": "光谷新城",
+      "subdistrict": "东湖高新 · 关山大道片区",
+      "description": "玻璃幕墙研发大厦与绿地公园串联出武汉光电子产业创新高地。",
+      "target_lon": 114.40425,
+      "target_lat": 30.50045,
+      "target_alt": 48,
+      "camera_lon": 114.39425,
+      "camera_lat": 30.49345,
+      "camera_alt": 310
+    },
+    {
+      "id": "maanshan_forest",
+      "name": "马鞍山森林公园",
+      "district": "光谷新城",
+      "subdistrict": "东湖高新 · 东湖南岸山岭",
+      "description": "连绵青山与湿地水塘交织于东湖南缘，为光谷提供生态背景屏障。",
+      "target_lon": 114.44275,
+      "target_lat": 30.53045,
+      "target_alt": 65,
+      "camera_lon": 114.42875,
+      "camera_lat": 30.53945,
+      "camera_alt": 340
+    }
+  ],
+  "data_sources": [
+    {
+      "group": "地理空间与基础地图数据",
+      "items": [
+        {
+          "name": "OpenStreetMap (OSM) / Geofabrik Hubei",
+          "desc": "武汉道路、建筑轮廓、桥梁、水系、公园及地标定位矢量数据",
+          "url": "https://download.geofabrik.de/asia/china/hubei.html"
+        }
+      ]
+    },
+    {
+      "group": "地形与遥感影像数据",
+      "items": [
+        {
+          "name": "Copernicus DEM GLO-30",
+          "desc": "30米分辨率数字高程模型，重建蛇山、龟山、珞珈山、磨山与江城地形",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/"
+        },
+        {
+          "name": "Copernicus Sentinel-2 Level-2A",
+          "desc": "10米分辨率卫星真彩影像与地表反照率纹理融合",
+          "url": "https://earth-search.aws.element84.com/v1"
+        }
+      ]
+    },
+    {
+      "group": "建筑高度与三维体量数据",
+      "items": [
+        {
+          "name": "3D-GloBFP / CNBH-10m / GHS-BUILT-H（可插拔增强）",
+          "desc": "建筑轮廓与高度交叉校正，未挂载时由多源融合城市语义模型自动补全",
+          "url": "https://zenodo.org/records/15487006"
+        }
+      ]
+    },
+    {
+      "group": "植被与生态环境数据",
+      "items": [
+        {
+          "name": "ESA WorldCover 10m",
+          "desc": "10米全球土地覆盖分类，识别林地、湿地、草地、水体与建设用地",
+          "url": "https://esa-worldcover.org/"
+        },
+        {
+          "name": "Meta/WRI CHMv2 & UGS-1m（可插拔增强）",
+          "desc": "高分辨率冠层高度与城市绿地分布，驱动四类生态植被立体建模",
+          "url": "https://registry.opendata.aws/dataforgood-fb-forestsv2/"
+        }
+      ]
+    }
+  ]
+}

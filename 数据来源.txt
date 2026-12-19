@@ -1,0 +1,69 @@
+============================================================
+一、地理空间与基础地图数据
+============================================================
+
+1. 开放街道地图（OpenStreetMap，OSM）
+用途：道路、建筑轮廓、桥梁、水系、景点及公共设施定位。
+地址：https://www.openstreetmap.org/
+
+2. Geofabrik 浙江省开放地图数据（Geofabrik OpenStreetMap Data Extracts – Zhejiang）
+用途：浙江省原始地理矢量数据下载。
+地址：https://download.geofabrik.de/asia/china/zhejiang.html
+
+============================================================
+二、地形与遥感影像数据
+============================================================
+
+3. 欧盟哥白尼全球数字高程模型（Copernicus Digital Elevation Model，GLO-30）
+用途：30米分辨率地形、山体起伏及地表高程重建。
+地址：https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+
+4. 欧盟哥白尼哨兵二号卫星影像（Copernicus Sentinel-2 Level-2A）
+用途：10米分辨率卫星真彩影像、地表纹理及植被识别。
+地址：https://dataspace.copernicus.eu/data-collections/copernicus-sentinel-missions/sentinel-2
+
+5. 开放航空影像地图（OpenAerialMap，OAM）
+用途：局部无人机航拍及高分辨率正射影像。
+地址：https://openaerialmap.org/
+
+============================================================
+三、建筑轮廓与高度数据
+============================================================
+
+6. 全球三维建筑轮廓数据集（3D Global Building Footprint Dataset，3D-GloBFP）
+用途：建筑平面轮廓、单体建筑高度估算及城市体量重建。
+地址：
+- https://zenodo.org/records/15487006
+- https://figshare.com/articles/dataset/28906499
+
+7. 中国10米分辨率建筑高度数据集（Chinese Building Height at 10 m Resolution，CNBH-10m）
+用途：中国城市建筑高度估算及交叉校正。
+地址：https://zenodo.org/records/7923866
+
+8. 全球人类住区建筑高度数据集（Global Human Settlement Layer – Building Height，GHS-BUILT-H）
+发布机构：欧盟委员会联合研究中心（Joint Research Centre，JRC）
+用途：区域平均建筑高度分析及异常高度校验。
+地址：https://human-settlement.emergency.copernicus.eu/ghs_buH2023.php
+
+9. 杭州建筑立面数据集（Hznu Facade Dataset）
+用途：杭州本地住宅、办公楼及建筑外立面实景纹理。
+地址：https://data.mendeley.com/datasets/k387xkyc5f/1
+
+============================================================
+四、植被与生态环境数据
+============================================================
+
+10. 全球高分辨率森林冠层高度地图（High Resolution Canopy Height Maps，CHMv2）
+发布机构：世界资源研究所（World Resources Institute，WRI）与 Meta
+用途：树木高度估算、森林覆盖及山体植被分布重建。
+地址：https://registry.opendata.aws/dataforgood-fb-forestsv2/
+
+11. 欧洲空间局全球土地覆盖数据集（ESA WorldCover）
+用途：10米分辨率森林、草地、农田、水体及建设用地分类。
+地址：https://esa-worldcover.org/en/data-access
+
+12. 中国31个主要城市1米分辨率城市绿地数据集（Urban Green Space Mapping at 1 m Resolution，UGS-1m）
+用途：城市绿地、公园、植被覆盖及绿化空间识别。
+地址：
+- https://doi.org/10.57760/sciencedb.07049
+- https://essd.copernicus.org/articles/15/555/2023/
