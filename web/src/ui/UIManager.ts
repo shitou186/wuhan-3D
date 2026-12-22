@@ -352,7 +352,10 @@ export class UIManager {
     const status = document.createElement('div');
     status.className = 'status-bar';
     status.innerHTML = `
-      <span class="status-link" id="btn-data-sources">© OpenStreetMap contributors · Copernicus · 数据来源</span>
+      <div class="status-attribution">
+        <a class="status-link status-repository" href="https://github.com/shitou186/wuhan-3D" target="_blank" rel="noopener noreferrer">github.com/shitou186/wuhan-3D</a>
+        <span class="status-link" id="btn-data-sources">© OpenStreetMap contributors · Copernicus · 数据来源</span>
+      </div>
       <span>拖动环绕 · 滚轮缩放 · WASD 飞行 · Q/E 升降</span>
       <span class="status-telemetry">视点高程 680 m / 000°</span>
     `;

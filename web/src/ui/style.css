@@ -618,6 +618,18 @@ body {
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
 }
 
+.status-attribution {
+  position: relative;
+}
+
+.status-repository {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 0;
+  color: inherit;
+  white-space: nowrap;
+}
+
 .status-link {
   cursor: pointer;
   transition: color 0.18s;
